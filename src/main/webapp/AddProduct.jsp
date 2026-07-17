@@ -77,10 +77,17 @@ body{
         %>
     </div>
 
-    <a href="product.html" class="link">
+      <a href="product.html" class="link">
         Add Product Details
     </a>
 
+    <a href="delete.html" class="link">
+        Delete Product Details
+    </a>
+    
+     <a href="update.html" class="link">
+        Update Product Details
+    </a>
     <a href="view" class="link">
         View Product Details
     </a>
